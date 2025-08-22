@@ -1,0 +1,291 @@
+{
+  "timestamp": "2025-08-22T10:58:00.453Z",
+  "summary": {
+    "critical": 5,
+    "high": 27,
+    "medium": 3,
+    "total": 35
+  },
+  "vulnerabilities": [
+    {
+      "type": "AUTO_REFRESH_DISABLED",
+      "file": "middleware.ts",
+      "line": 77,
+      "description": "autoRefreshToken está desabilitado - sessões expiram sem renovação",
+      "severity": "CRITICAL",
+      "timestamp": "2025-08-22T10:58:00.419Z"
+    },
+    {
+      "type": "PERMISSIVE_FALLBACK",
+      "file": "middleware.ts",
+      "line": 185,
+      "description": "Fallback permissivo permite bypass de autenticação com cookies",
+      "severity": "CRITICAL",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "INCOMPLETE_SECURITY_HEADERS",
+      "file": "middleware.ts",
+      "line": 251,
+      "description": "Headers de segurança incompletos - faltam CSP, HSTS",
+      "severity": "MEDIUM",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "CLIENT_SIDE_AUTH",
+      "file": "hooks/use-auth.ts",
+      "line": 1,
+      "description": "Hook de autenticação roda no cliente - vulnerável a bypass via DevTools",
+      "severity": "CRITICAL",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "WEAK_TOKEN_VALIDATION",
+      "file": "hooks/use-auth.ts",
+      "line": 63,
+      "description": "Validação de token inadequada - apenas warning sem re-autenticação",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "EXPOSED_SECRETS",
+      "file": ".env.local",
+      "line": 1,
+      "description": "Arquivo .env.local presente no repositório - chaves expostas",
+      "severity": "CRITICAL",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "PUBLIC_API_KEYS",
+      "file": ".env.local",
+      "line": 2,
+      "description": "Chave anônima do Supabase exposta publicamente",
+      "severity": "CRITICAL",
+      "timestamp": "2025-08-22T10:58:00.420Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/questoes/page.tsx",
+      "line": 115,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.424Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/[simuladoId]/executar/page.tsx",
+      "line": 104,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.424Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/[simuladoId]/executar/page.tsx",
+      "line": 190,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.424Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/[simuladoId]/historico/page.tsx",
+      "line": 67,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.424Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/[simuladoId]/historico/page.tsx",
+      "line": 78,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.425Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/page.tsx",
+      "line": 134,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.425Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "app/concursos/[id]/simulados/page.tsx",
+      "line": 171,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.425Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/concursos/criar-simulado-modal.tsx",
+      "line": 243,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.435Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/concursos/importar-simulado-json-modal.tsx",
+      "line": 208,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.435Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/lembrete-hidratacao.tsx",
+      "line": 31,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.436Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/planejador-refeicoes.tsx",
+      "line": 35,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.437Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/planejador-refeicoes.tsx",
+      "line": 74,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.437Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/registro-refeicoes.tsx",
+      "line": 57,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.438Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "components/registro-refeicoes.tsx",
+      "line": 104,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.438Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-compromissos.ts",
+      "line": 34,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.444Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 75,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 144,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 179,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 481,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 534,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 564,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 776,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 942,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "MANUAL_USER_FILTER",
+      "file": "hooks/use-concursos.ts",
+      "line": 967,
+      "description": "Filtro manual user_id - deveria usar RLS",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.445Z"
+    },
+    {
+      "type": "URL_SESSION_DETECTION",
+      "file": "lib/supabase.ts",
+      "line": 22,
+      "description": "detectSessionInUrl habilitado - pode ser explorado",
+      "severity": "MEDIUM",
+      "timestamp": "2025-08-22T10:58:00.449Z"
+    },
+    {
+      "type": "INSECURE_STORAGE",
+      "file": "lib/supabase.ts",
+      "line": 24,
+      "description": "Uso de localStorage para tokens - vulnerável a XSS",
+      "severity": "MEDIUM",
+      "timestamp": "2025-08-22T10:58:00.449Z"
+    },
+    {
+      "type": "NO_CSRF_PROTECTION",
+      "file": "Application",
+      "line": 0,
+      "description": "Proteção CSRF ausente - vulnerável a ataques cross-site",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.449Z"
+    },
+    {
+      "type": "NO_RATE_LIMITING",
+      "file": "Application",
+      "line": 0,
+      "description": "Rate limiting ausente - vulnerável a ataques de força bruta",
+      "severity": "HIGH",
+      "timestamp": "2025-08-22T10:58:00.449Z"
+    }
+  ]
+}
